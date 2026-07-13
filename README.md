@@ -1,1 +1,1 @@
-# Stock app
+# Stock app created using yfinance
